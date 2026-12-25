@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T06:58:52.801Z",
+  "generatedAt": "2026-12-25T14:37:29.552Z",
   "bitcoin": {
     "coinGeckoPrice": {
-      "usd": 49707
+      "usd": 49556
     }
   },
   "pi": {
@@ -20,45 +20,45 @@
           "is_active": 1,
           "infinite_supply": false,
           "is_fiat": 0,
-          "circulating_supply": 11543162412.516068,
+          "circulating_supply": 11543163385.656067,
           "total_supply": 100000000000,
           "max_supply": 100000000000,
           "date_added": "2025-02-11T07:16:10.000Z",
           "num_market_pairs": 73,
-          "cmc_rank": 61,
-          "last_updated": "2026-12-25T06:58:52.241Z",
+          "cmc_rank": 63,
+          "last_updated": "2026-12-25T14:37:27.209Z",
           "tvl_ratio": null,
           "platform": null,
-          "self_reported_circulating_supply": 11543162188.1,
-          "self_reported_market_cap": 671975410.5393493,
-          "minted_market_cap": 5821415307.08,
+          "self_reported_circulating_supply": 11543163116.16,
+          "self_reported_market_cap": 662669522.0621408,
+          "minted_market_cap": 5740796655.07,
           "quote": {
             "USD": {
-              "price": 0.058214153070819515,
-              "volume_24h": 4242902.28604426,
-              "volume_change_24h": 70.521269786128,
-              "cex_volume_24h": 4242902.28604426,
+              "price": 0.057407966550730626,
+              "volume_24h": 5329055.105945202,
+              "volume_change_24h": 91.554266781932,
+              "cex_volume_24h": 5329055.105945202,
               "dex_volume_24h": 0,
-              "percent_change_1h": -0.626676467569,
-              "percent_change_24h": 7.757077219066,
-              "percent_change_7d": 14.284502208509,
-              "percent_change_30d": 8.048244929985,
-              "percent_change_60d": -22.788304671348,
-              "percent_change_90d": -36.065731601355,
-              "market_cap": 671975423.6035407,
-              "market_cap_dominance": 0.0373,
-              "fully_diluted_market_cap": 5821415307.08,
+              "percent_change_1h": 1.315334111317,
+              "percent_change_24h": 4.440283849154,
+              "percent_change_7d": 5.868311374389,
+              "percent_change_30d": 8.610826273522,
+              "percent_change_60d": -24.587869510034,
+              "percent_change_90d": -37.037687379743,
+              "market_cap": 662669537.533362,
+              "market_cap_dominance": 0.0368,
+              "fully_diluted_market_cap": 5740796655.07,
               "tvl": null,
-              "last_updated": "2026-12-25T06:58:05.000Z"
+              "last_updated": "2026-12-25T14:36:05.000Z"
             }
           }
         }
       },
       "status": {
-        "timestamp": "2026-12-25T06:58:52.644Z",
+        "timestamp": "2026-12-25T14:37:29.400Z",
         "error_code": 0,
         "error_message": null,
-        "elapsed": 6,
+        "elapsed": 8,
         "credit_count": 1,
         "notice": null
       }
